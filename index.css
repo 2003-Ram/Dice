@@ -1,0 +1,28 @@
+img{
+    width: 80%;
+    border-radius: 25px;
+}
+p{
+    font-size: 2rem;
+    color: bisque;
+    font-family: 'Courier New', Courier, monospace;
+}
+.container{
+    width: 70%;
+    margin: auto;
+    text-align: center;
+}
+.dice{
+    text-align: center;
+    display: inline-block;
+}
+body{
+    background-color:blanchedalmond;
+}
+h1{
+    margin: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: aqua;
+    font-size: 8rem;
+    text-shadow: 5px 0 black;
+}
